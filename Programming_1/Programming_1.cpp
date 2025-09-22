@@ -15,6 +15,8 @@ int main()
     double Percent3 = 10;
     double AmountDetucted;
 
+	cout << "Your monthly income is: " << MonthlyIncome << "$" << endl;
+	cout << "----------------------------------------" << endl;
     AmountDetucted = MonthlyIncome * (Percent / 100);
     cout << "if you deduct " << Percent << "% you will be saving " << AmountDetucted << "$ per month" << endl;
 	cout << "----------------------------------------" << endl;
